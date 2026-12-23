@@ -2,6 +2,10 @@
 
 Two players, one terminal. Keep the ball in play: the first player to miss loses the round. This is a standalone Rust remake of `ionisingTuna/pong-cli` with the original controls, three-cell paddles and 50 × 15 court.
 
+## Screenshots
+
+![An active Pong rally showing the court, two paddles, ball and keyboard controls](./terminal-pong.png)
+
 ## Play
 
 Install stable Rust with Cargo, clone this repository, then run the following in a terminal at least 50 columns wide and 20 rows tall:
