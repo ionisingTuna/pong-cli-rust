@@ -1,0 +1,17 @@
+{
+  "name": "pong-cli-web",
+  "version": "1.0.0",
+  "description": "Browser edition of Pong CLI",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server --bind 127.0.0.1 8000 --directory dist"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "dependencies": {
+    "@xterm/xterm": "6.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two players, one keyboard. Play the Rust terminal remake of Pong in your browser.">
+<title>Pong CLI | Browser edition</title>
+<link rel="stylesheet" href="./xterm.css">
+<link rel="stylesheet" href="./style.css">
+<main>
+  <header>
+    <p class="eyebrow">Browser edition / 01</p>
+    <h1>Pong CLI</h1>
+    <p>Two players, one keyboard. First miss loses.</p>
+  </header>
+  <section aria-label="Pong game">
+    <div class="terminal-bar">
+      <span>● &nbsp; local terminal</span>
+      <span id="grid-size">50 × 20</span>
+    </div>
+    <div class="terminal-body"><div id="terminal" aria-label="Pong court"></div></div>
+    <div class="actions">
+      <p id="status" role="status">Loading Pong…</p>
+      <button id="play" type="button" disabled>Play</button>
+    </div>
+  </section>
+  <ul class="controls" aria-label="Keyboard controls">
+    <li>Player 1 <kbd>W</kbd> <kbd>S</kbd></li>
+    <li>Player 2 <kbd>↑</kbd> <kbd>↓</kbd></li>
+    <li>Serve / replay <kbd>Enter</kbd></li>
+    <li>Exit rally <kbd>Esc</kbd></li>
+  </ul>
+  <noscript>Pong needs JavaScript and WebAssembly to play.</noscript>
+</main>
+<script type="module" src="./play.mjs"></script>
+</html>
