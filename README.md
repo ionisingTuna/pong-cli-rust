@@ -1,5 +1,7 @@
 # Pong CLI in Rust
 
+https://github.com/user-attachments/assets/256deac3-65c5-441d-a695-2acca87cf06c
+
 [Watch the 8 second promo](promo/promo.mp4)
 
 Two players, one terminal. Keep the ball in play: the first player to miss loses the round. This is a standalone Rust remake of `ionisingTuna/pong-cli` with the original controls, three-cell paddles and 50 × 15 court.
